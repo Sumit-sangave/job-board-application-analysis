@@ -1,0 +1,17 @@
+Application Performance Review | July–September 2026
+
+The analysis covers 1,200 unique applications received between July and September 2026.
+
+Referrals achieved the highest hiring rate, generating 10.74 hires per 100 applications. Search generated the highest number of hires (25). 
+However, referrals led only in Design and Marketing. Search performed best in Data and Finance, college in Operations, and email in Software. 
+These rankings require caution because some categories have limited observations, particularly Finance, which recorded only one hire.
+
+Applications completing all four steps achieved a shortlisting rate of 48.4%, compared with 9.3% for incomplete applications. 
+This represents a difference of 39.1 percentage points. Applicant motivation and qualifications may also influence this relationship.
+
+Among applications receiving a response, paid roles had a median response time of three days, compared with seven days for unpaid roles. 
+The percentage without a recorded response was 13.1% for paid roles and 29.6% for unpaid roles. Recent applications may still receive responses.
+
+Recommendation: Next month, introduce a pilot programme providing automated reminders to randomly selected employers offering unpaid roles 
+after three days without a response. Compare their seven-day response rates with employers receiving no reminders to evaluate whether the 
+intervention improves responsiveness.
